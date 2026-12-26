@@ -1,0 +1,392 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Baccha ❤️🎄</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(135deg, #063d2e, #102c25, #6b102b);
+    overflow-x: hidden;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 65px);
+    color: #ffdf91;
+    text-shadow: 0 0 20px pink;
+}
+
+.subtitle {
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #e82e5b;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+    transition: .3s;
+}
+
+button:hover {
+    background: #ff7594;
+    transform: scale(1.05);
+}
+
+.card {
+    background: #fff5e8;
+    color: #5c2637;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 0 30px #0005;
+}
+
+.card h2 {
+    color: #b51f49;
+}
+
+.letter p {
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.gifts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.gift {
+    background: #fff0d8;
+    color: #8d2040;
+    padding: 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gift:hover {
+    transform: translateY(-5px);
+}
+
+.gift span {
+    font-size: 42px;
+}
+
+.gift p {
+    display: none;
+    line-height: 1.6;
+}
+
+footer {
+    padding: 40px;
+    color: #ffdf91;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    animation: snowfall linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+@media(max-width:600px) {
+    .card {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    .letter p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- YOUR CHRISTMAS SONG -->
+
+<audio id="mySong" loop preload="auto">
+    <source src="Chaar_Kadam.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+
+    <h1>Baccha ❤️</h1>
+
+    <div class="subtitle">
+        Thank you for coming into my small world. 💖<br>
+        You made my life more beautiful. ✨
+    </div>
+
+    <h2>🎄 Merry Christmas Baccha 🎄</h2>
+
+    <div style="font-size:50px">
+        🎁 ❤️ ❄️ 🧸 🌹
+    </div>
+
+    <button onclick="openLetter()">
+        Open Your Christmas Gift 💌
+    </button>
+
+    <button onclick="playSong()">
+        ❤️ Play Our Song 🎵
+    </button>
+
+    <p id="musicStatus">🎵 Our special song is waiting...</p>
+
+</section>
+
+<!-- LOVE LETTER -->
+
+<div class="card" id="letter">
+
+<h2>💌 To My Dearest Baccha 💌</h2>
+
+<div class="letter">
+
+<p>
+My sweetest Baccha, my beautiful Christmas blessing, this little world on this screen is made just for you. I wish I could wrap up every beautiful feeling in my heart, tie it with a golden ribbon, and place it gently in your hands. Since I cannot do that, I made you this tiny Christmas surprise instead. Every snowflake, every sparkle, every little heart here carries one simple message: I am so grateful that you came into my small world. You have made ordinary days feel warmer, brighter, and more meaningful.
+</p>
+
+<p>
+Before you came into my life, my world was just my world. It had its usual mornings, familiar evenings, quiet moments, and little dreams. Then you arrived, Baccha, and somehow the same sky began to look prettier. A simple message from you can make a difficult day softer. Your smile can turn a normal moment into a memory I want to keep.
+</p>
+
+<p>
+Thank you for coming into my small world, Baccha. Thank you for being you: for your kindness, your little ways, your laughter, your thoughts, and all the things that make you wonderfully different. Thank you for every conversation, every sweet moment, and every time you made me smile without even trying.
+</p>
+
+<p>
+If I could give you one gift this Christmas, it would be the chance to see yourself through my eyes for just a minute. You would see someone precious, someone whose presence makes life feel a little more beautiful. You deserve gentle words, genuine care, respect, laughter, peace, and all the good things life can offer.
+</p>
+
+<p>
+I cannot promise that every day will be perfect. Life can be busy, plans can change, and sometimes words may not come out exactly as we mean them. But I can promise to value the good moments, to listen with care, to celebrate your happiness, and to cheer for your dreams.
+</p>
+
+<p>
+May this Christmas bring you a heart full of peace, a home full of warmth, and a future filled with beautiful surprises. May your worries become lighter, your hopes grow stronger, and your hard work bring you reasons to feel proud.
+</p>
+
+<p>
+I wish I could send you a thousand roses, a sky full of stars, a mountain of chocolates, the softest teddy bear, and a little box containing every happy memory. So imagine this page as a tiny gift box. The hearts are hugs, the stars are wishes, the music is a warm little background to this message, and every word is wrapped with care.
+</p>
+
+<p>
+Baccha, keep chasing the dreams that make your eyes sparkle. Never make yourself smaller to fit into someone else's expectations. Be proud of how far you have come, be patient with your journey, and give yourself the same kindness you give to others.
+</p>
+
+<p>
+Thank you for the little memories we already have and for all the lovely moments still waiting ahead. Let us collect reasons to laugh, celebrate small victories, share honest thoughts, and make ordinary moments special.
+</p>
+
+<p>
+So, Baccha, here is my Christmas wish for you: may your mornings begin with hope, your nights end with peace, and every new chapter bring you closer to the happiness you deserve.
+</p>
+
+<p>
+Thank you for coming into my small world and making it feel bigger, brighter, and full of magic.
+</p>
+
+<p>
+You are my special Christmas blessing. I hope this little surprise brings a beautiful smile to your face.
+</p>
+
+<p>
+Merry Christmas, Baccha! ❤️🎄
+</p>
+
+</div>
+
+<h2>Sending You A Thousand Hugs 🤗❤️</h2>
+
+</div>
+
+<!-- SURPRISE GIFTS -->
+
+<h2>🎁 Special Gifts For Baccha 🎁</h2>
+
+<div class="gifts">
+
+<div class="gift" onclick="gift(this)">
+<span>🌹</span>
+<h3>A Rose</h3>
+<p>One rose for your beautiful smile. ❤️🌹</p>
+</div>
+
+<div class="gift" onclick="gift(this)">
+<span>🍫</span>
+<h3>Chocolates</h3>
+<p>May your life always be sweet! 🍫💖</p>
+</div>
+
+<div class="gift" onclick="gift(this)">
+<span>🧸</span>
+<h3>Teddy Bear</h3>
+<p>A warm teddy hug just for you! 🤗❤️</p>
+</div>
+
+<div class="gift" onclick="gift(this)">
+<span>👑</span>
+<h3>A Crown</h3>
+<p>You are precious and deserve the best. 👑</p>
+</div>
+
+<div class="gift" onclick="gift(this)">
+<span>⭐</span>
+<h3>Magic Stars</h3>
+<p>May all your dreams come true! ✨</p>
+</div>
+
+<div class="gift" onclick="gift(this)">
+<span>💌</span>
+<h3>Love Letter</h3>
+<p>You are my special Christmas blessing! ❤️</p>
+</div>
+
+</div>
+
+<footer>
+
+<h2>🎄 Merry Christmas Baccha 🎄</h2>
+
+<p>
+Made with lots of love, happiness and care. ❤️
+</p>
+
+<p>
+You will always have a special place in my little world. 💖
+</p>
+
+</footer>
+
+<script>
+
+// Open letter
+function openLetter() {
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// Play song
+function playSong() {
+
+    const song = document.getElementById("mySong");
+
+    song.play().then(() => {
+
+        document.getElementById("musicStatus").innerHTML =
+        "❤️ Chaar Kadam is playing... 🎵";
+
+    }).catch(() => {
+
+        document.getElementById("musicStatus").innerHTML =
+        "Please check your MP3 file location. 🎵";
+
+    });
+
+}
+
+// Gift surprises
+function gift(element) {
+
+    let message = element.querySelector("p");
+
+    if (message.style.display === "block") {
+
+        message.style.display = "none";
+
+    } else {
+
+        message.style.display = "block";
+
+    }
+
+}
+
+// Snowfall animation
+for (let i = 0; i < 60; i++) {
+
+    let snow = document.createElement("div");
+
+    snow.className = "snow";
+
+    snow.innerHTML = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+
+    snow.style.animationDuration =
+        (Math.random() * 5 + 5) + "s";
+
+    snow.style.animationDelay =
+        Math.random() * 5 + "s";
+
+    snow.style.fontSize =
+        (Math.random() * 15 + 10) + "px";
+
+    document.body.appendChild(snow);
+
+}
+
+// Attempt autoplay
+window.addEventListener("load", function() {
+
+    const song = document.getElementById("mySong");
+
+    song.play().catch(() => {
+
+        document.getElementById("musicStatus").innerHTML =
+        "🎵 Tap Play Our Song to start the music ❤️";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+```
